@@ -35,12 +35,12 @@ export class RankingApiService {
               ? cosmetics.find(c => c.id === equippedRecord.cosmetic_id && c.type === 'avatar')
               : null;
 
-              
+
             const entry = new RankingEntry();
             entry.position      = ur.rank;
             entry.username      = user?.name ?? 'Unknown';
             entry.score         = ur.score;
-            entry.avatarUrl = equippedCosmetic?.image_url ?? 'assets/images/cosmetics/eco-hat.png';
+            entry.avatarUrl = equippedCosmetic?.image_url ?? 'assets/images/cosmetics/eco-eco-hat.png';
             entry.isCurrentUser = ur.user_id === currentUserId;
             return entry;
           });

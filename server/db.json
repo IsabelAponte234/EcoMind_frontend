@@ -17,7 +17,7 @@
       "streak": 7,
       "commitment": "I will reduce my energy consumption by turning off equipment I do not use.",
       "registered_at": "2026-05-01",
-      "gem_balance": 0,
+      "gem_balance": 400,
       "ecopoints": 420
     },
     {
@@ -1614,7 +1614,7 @@
       "user_id": 1,
       "cosmetic_id": 1,
       "acquired_at": "2026-05-02",
-      "equipped": false
+      "equipped": true
     },
     {
       "id": 2,
@@ -1649,14 +1649,14 @@
       "user_id": 1,
       "cosmetic_id": 5,
       "acquired_at": "2026-05-11",
-      "equipped": true
+      "equipped": false
     },
     {
       "id": 7,
       "user_id": 1,
       "cosmetic_id": 2,
       "acquired_at": "2026-05-11",
-      "equipped": false
+      "equipped": true
     }
   ],
   "multiplier": [
@@ -1770,6 +1770,14 @@
       "amount_paid": 65.99,
       "payment_status": "approved",
       "payment_reference": "PAY-1778463717219"
+    },
+    {
+      "id": 6,
+      "user_id": 1,
+      "purchase_date": "2026-05-11",
+      "amount_paid": 4.99,
+      "payment_status": "approved",
+      "payment_reference": "PAY-1778475336019"
     }
   ],
   "gem_movement": [
@@ -1867,6 +1875,13 @@
       "origin": "cosmetic",
       "origin_id": 2,
       "id": 12
+    },
+    {
+      "user_id": 1,
+      "type": "purchase",
+      "amount": 500,
+      "origin": "gem_package",
+      "id": 13
     }
   ],
   "collaborative_quest_session": [
